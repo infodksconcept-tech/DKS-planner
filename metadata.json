@@ -1,0 +1,5 @@
+{
+  "name": "DKS Échafaudage Planner",
+  "description": "Logiciel de planification 3D et d'estimation de matériel pour DKS ÉCHAFAUDAGE. Calcul automatique des pièces et visualisation.",
+  "requestFramePermissions": []
+}

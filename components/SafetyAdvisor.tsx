@@ -1,0 +1,1 @@
+// Ce composant a été supprimé pour simplifier l'application.
